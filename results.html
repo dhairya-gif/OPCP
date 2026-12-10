@@ -33,9 +33,10 @@
                 <div>
                     <h1 class="page-title mb-1">Search results</h1>
                     <p class="auth-subheading mb-0" id="queryLabel">Products matching “Samsung Galaxy S24”</p>
-                </div><span class="demo-badge">1 SAMPLE PRODUCT</span>
+                </div><span class="demo-badge" id="countBadge">1 SAMPLE PRODUCT</span>
             </div>
-            <article class="product-card p-3 result-card">
+            <article class="product-card p-3 result-card" id="productCard"
+                data-keywords="samsung galaxy s24 phone phones mobile onyx black unlocked 5g">
                 <div class="row g-3 align-items-center">
                     <div class="col-12 col-md-auto"><a href="product.html" aria-label="View Galaxy S24"><img
                                 class="result-product-image" src="images/galaxy-s24.png"
@@ -58,8 +59,8 @@
                     </div>
                 </div>
             </article>
-            <p class="result-meta mt-4 mb-0">This preview includes one sample product. <a href="index.html"
-                    class="auth-link fw-medium ms-2">Back to home</a>
+            <p id="noResult" class="result-meta" style="display:none;">No products found</p>
+            <p class="result-meta mt-4 mb-0"><a href="index.html" class="auth-link fw-medium ms-2">Back to home</a>
             </p>
         </div>
     </main>
@@ -68,13 +69,44 @@
             class="container site-container px-4 px-lg-5 d-flex flex-wrap justify-content-between align-items-center gap-2">
             <span class="fw-semibold">OPCP</span><span>Sample frontend · Prices and store details are
                 illustrative.</span>
-            </div>
+        </div>
     </footer>
     <script>
-        const p = new URLSearchParams(location.search); 
-        const q = p.get('q') || p.get('category'); 
-        if (q) { document.getElementById('search').value = q; 
-        document.getElementById('queryLabel').textContent = 'Products matching “' + q + '”'; 
+        const p = new URLSearchParams(location.search);
+        const q = (p.get('q') || p.get('category') || '').trim();
+
+        const card = document.getElementById('productCard');
+        const noResult = document.getElementById('noResult');
+        const badge = document.getElementById('countBadge');
+
+        if (q) {
+            document.getElementById('search').value = q;
+            document.getElementById('queryLabel').textContent = 'Products matching “' + q + '”';
+        }
+
+        // check if every word typed is in the product keywords
+        const keywords = card.dataset.keywords;
+        const words = q.toLowerCase().split(' ');
+        let found = true;
+
+        for (let i = 0; i < words.length; i++) {
+            if (!keywords.includes(words[i])) {
+                found = false;
+            }
+        }
+
+        // empty search also counts as "not found"
+        if (q === '') {
+            found = false;
+            document.getElementById('queryLabel').textContent = 'Please type something to search';
+            noResult.textContent = 'Please enter a product name to search.';
+        }
+
+        // hide the card if it doesn't match
+        if (!found) {
+            card.style.display = 'none';
+            noResult.style.display = 'block';
+            badge.textContent = '0 PRODUCTS';
         }
     </script>
 </body>
