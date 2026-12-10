@@ -137,29 +137,29 @@
       </div>
     </footer>
   <script>
-  const loginForm = document.getElementById("loginForm");
-  const loginEmail = document.getElementById("loginEmail");
-  const loginEmailError = document.getElementById("loginEmailError");
-  const gmailPattern = /^[A-Za-z0-9]+(?:\.[A-Za-z0-9]+)*(?:\+[A-Za-z0-9]+)?@gmail\.com$/i;
-  const gmailFormatMessage = "Enter a valid Gmail address, such as name@gmail.com.";
+    const loginForm = document.getElementById("loginForm");
+    const loginEmail = document.getElementById("loginEmail");
+    const loginEmailError = document.getElementById("loginEmailError");
+    const gmailPattern = /^[A-Za-z0-9]+(?:\.[A-Za-z0-9]+)*(?:\+[A-Za-z0-9]+)?@gmail\.com$/i;
+    const gmailFormatMessage = "Enter a valid Gmail address, such as name@gmail.com.";
 
-  function validateGmail() {
-    const value = loginEmail.value.trim();
-    const invalidFormat = value.length > 0 && !gmailPattern.test(value);
-    loginEmail.setCustomValidity(invalidFormat ? gmailFormatMessage : "");
-    loginEmailError.hidden = !invalidFormat;
-    return value.length > 0 && !invalidFormat;
-  }
+    function validateGmail() {
+      const value = loginEmail.value.trim();
+      const invalidFormat = value.length > 0 && !gmailPattern.test(value);
+      loginEmail.setCustomValidity(invalidFormat ? gmailFormatMessage : "");
+      loginEmailError.hidden = !invalidFormat;
+      return value.length > 0 && !invalidFormat;
+    }
 
-  loginEmail.addEventListener("input", validateGmail);
-  loginEmail.addEventListener("blur", validateGmail);
-  validateGmail();
+    loginEmail.addEventListener("input", validateGmail);
+    loginEmail.addEventListener("blur", validateGmail);
+    validateGmail();
 
-  loginForm.addEventListener("submit", (event) => {
+    loginForm.addEventListener("submit", (event) => {
     event.preventDefault();
-    if (!validateGmail() || !loginForm.reportValidity()) return;
-    window.location.href = "index.html";
-  });
+    if (!validateGmail() || !loginForm.reportValidity()) 
+    return;
+    window.location.href = "index.html";});
 </script>
 </body>
 </html>

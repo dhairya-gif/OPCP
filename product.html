@@ -1,2 +1,112 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Product details — OPCP</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link rel="stylesheet" href="css/styles.css"></head><body class="d-flex flex-column min-vh-100"><header class="site-navbar d-flex align-items-center"><nav class="container site-container px-4 px-lg-5 d-flex justify-content-between align-items-center"><div class="d-flex align-items-center gap-4"><a href="index.html" class="site-brand">OPCP</a><a href="index.html" class="nav-link-main">Home</a></div><div class="d-flex align-items-center gap-3"><a href="login.html" class="nav-link-login">Log in</a><a href="signup.html" class="btn btn-brand btn-nav-signup d-none d-sm-inline-flex">Sign up</a></div></nav></header><main class="flex-grow-1 py-4"><div class="container site-container px-4 px-lg-5"><div class="d-flex align-items-center gap-3 mb-4"><a href="results.html" class="auth-link fw-medium small">Back to results</a><span class="result-note">·</span><a href="index.html" class="auth-link fw-medium small">Home</a></div><section class="row g-4 g-lg-5 align-items-center mb-5"><div class="col-lg-5"><div class="product-photo-main"><img src="images/galaxy-s24.png" alt="Midnight blue Samsung Galaxy S24 smartphone"></div></div><div class="col-lg-7"><p class="result-meta fw-medium mb-2">SAMSUNG · SMARTPHONES</p><h1 class="product-detail-title mb-2">Galaxy S24 5G</h1><p class="hero-subtitle mb-3">A compact flagship with a bright 6.2-inch Dynamic AMOLED display, 50 MP main camera and all-day battery. This page uses sample listing data.</p><div class="d-flex flex-wrap gap-2 mb-4"><span class="detail-chip">Onyx Black</span><span class="detail-chip">128 GB</span><span class="detail-chip">Unlocked · 5G</span></div><p class="result-note mb-1">Lowest sample price</p><p class="product-detail-price mb-0">₹ 64,999</p></div></section><section class="mb-4"><div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4"><div><h2 class="product-detail-title mb-1">Compare store offers</h2><p class="auth-subheading mb-0">Compare the same storage and color across sample retailers.</p></div><span class="demo-badge">2 SAMPLE STORES</span></div><div class="store-heading d-flex flex-wrap justify-content-between align-items-center gap-2"><h3 class="store-name mb-0">TechHub</h3><span class="store-count">Ships in 2–4 days · Demo listing</span></div><div class="offer-row"><div class="row g-3 align-items-center"><div class="col-12 col-md-2"><p class="price-value mb-0">₹ 64,999</p></div><div class="col-12 col-md-4"><p class="offer-variant mb-1">Galaxy S24 · 128 GB · Onyx Black</p><p class="offer-detail mb-0">Seller: TechHub Retail</p></div><div class="col-12 col-md-4"><p class="offer-detail mb-1">Delivery: Free · 2–4 days</p><p class="offer-detail mb-0">Includes 1-year manufacturer warranty</p></div><div class="col-12 col-md-auto ms-md-auto"><a href="#comparison-note" class="btn-secondary-brand">View sample offer</a></div></div></div><div class="store-heading d-flex flex-wrap justify-content-between align-items-center gap-2 mt-4"><h3 class="store-name mb-0">GadgetLane</h3><span class="store-count">Ships in 3–5 days · Demo listing</span></div><div class="offer-row"><div class="row g-3 align-items-center"><div class="col-12 col-md-2"><p class="price-value mb-0">₹ 67,490</p></div><div class="col-12 col-md-4"><p class="offer-variant mb-1">Galaxy S24 · 256 GB · Onyx Black</p><p class="offer-detail mb-0">Seller: GadgetLane Online</p></div><div class="col-12 col-md-4"><p class="offer-detail mb-1">Delivery: Free · 3–5 days</p><p class="offer-detail mb-0">Includes 1-year manufacturer warranty</p></div><div class="col-12 col-md-auto ms-md-auto"><a href="#comparison-note" class="btn-secondary-brand">View sample offer</a></div></div></div><p id="comparison-note" class="comparison-note mt-4 mb-0">Demo only: sample stores, prices and delivery estimates are illustrative. No purchase links are connected.</p></section></div></main><footer class="site-footer d-flex align-items-center"><div class="container site-container px-4 px-lg-5 d-flex flex-wrap justify-content-between align-items-center gap-2"><span class="fw-semibold">OPCP</span><span>Sample frontend · No live store data.</span></div></footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Product details — OPCP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <header class="site-navbar d-flex align-items-center">
+        <nav class="container site-container px-4 px-lg-5 d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center gap-4"><a href="index.html" class="site-brand">OPCP</a><a
+                    href="index.html" class="nav-link-main">Home</a></div>
+            <div class="d-flex align-items-center gap-3"><a href="login.html" class="nav-link-login">Log in</a><a
+                    href="signup.html" class="btn btn-brand btn-nav-signup d-none d-sm-inline-flex">Sign up</a></div>
+        </nav>
+    </header>
+    <main class="flex-grow-1 py-4">
+        <div class="container site-container px-4 px-lg-5">
+            <div class="d-flex align-items-center gap-3 mb-4"><a href="results.html"
+                    class="auth-link fw-medium small">Back to results</a><span class="result-note">·</span><a
+                    href="index.html" class="auth-link fw-medium small">Home</a></div>
+            <section class="row g-4 g-lg-5 align-items-center mb-5">
+                <div class="col-lg-5">
+                    <div class="product-photo-main"><img src="images/galaxy-s24.png"
+                            alt="Midnight blue Samsung Galaxy S24 smartphone"></div>
+                </div>
+                <div class="col-lg-7">
+                    <p class="result-meta fw-medium mb-2">SAMSUNG · SMARTPHONES</p>
+                    <h1 class="product-detail-title mb-2">Galaxy S24 5G</h1>
+                    <p class="hero-subtitle mb-3">A compact flagship with a bright 6.2-inch Dynamic AMOLED display, 50
+                        MP main camera and all-day battery. This page uses sample listing data.</p>
+                    <div class="d-flex flex-wrap gap-2 mb-4"><span class="detail-chip">Onyx Black</span><span
+                            class="detail-chip">128 GB</span><span class="detail-chip">Unlocked · 5G</span></div>
+                    <p class="result-note mb-1">Lowest sample price</p>
+                    <p class="product-detail-price mb-0">₹ 64,999</p>
+                </div>
+            </section>
+            <section class="mb-4">
+                <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+                    <div>
+                        <h2 class="product-detail-title mb-1">Compare store offers</h2>
+                        <p class="auth-subheading mb-0">Compare the same storage and color across sample retailers.</p>
+                    </div><span class="demo-badge">2 SAMPLE STORES</span>
+                </div>
+                <div class="store-heading d-flex flex-wrap justify-content-between align-items-center gap-2">
+                    <h3 class="store-name mb-0">Amazon</h3><span class="store-count">Ships in 2–4 days · Demo
+                        listing</span>
+                </div>
+                <div class="offer-row">
+                    <div class="row g-3 align-items-center">
+                        <div class="col-12 col-md-2">
+                            <p class="price-value mb-0">₹ 64,999</p>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <p class="offer-variant mb-1">Galaxy S24 · 128 GB · Amber Yellow</p>
+                            <p class="offer-detail mb-0">Seller: Amazon</p>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <p class="offer-detail mb-1">Delivery: Free · 2–4 days</p>
+                            <p class="offer-detail mb-0">Includes 1-year manufacturer warranty</p>
+                        </div>
+                        <div class="col-12 col-md-auto ms-md-auto"><a
+                                href="https://www.amazon.in/Samsung-Galaxy-Smartphone-Yellow-Storage/dp/B0CS5ZZMN8/ref=sr_1_1?dib=eyJ2IjoiMSJ9.O3xB_kiiFUsvf5zmsm5j4l42uotxCj58VBqfVFXBGDvk0OEuqhpEiqdlCWXn5v4X7gP52rMlY7uyzHv2HftrgeDYf3b9eYQRmXmcEd4DGnxzRptasHwfCJLzfH2-KtoLqH7ryGx148cuwHf6XOrsJQW3uLD0aBqiwNH0ciAw3k0dW9rzc6fcXF9-XdCGAd9HFQEBOyWZSSlfKhGBiyj_CzbOxeOgY_tpClW5woXps5w.O9-ksy3gv38WlLltGgSMP-z0sUKpfaiohLNpfoO5BXI&dib_tag=se&keywords=Samsung%2BGalaxy%2BS24%2B5G%2BAI%2BSmartphone%2B(Amber%2BYellow%2C%2B8GB%2C%2B128GB%2BStorage)&nsdOptOutParam=true&qid=1796908476&sr=8-1&th=1"
+                                class="btn-secondary-brand">View offer</a></div>
+                    </div>
+                </div>
+                <div class="store-heading d-flex flex-wrap justify-content-between align-items-center gap-2 mt-4">
+                    <h3 class="store-name mb-0">Flipkart</h3><span class="store-count">Ships in 3–5 days · Demo
+                        listing</span>
+                </div>
+                <div class="offer-row">
+                    <div class="row g-3 align-items-center">
+                        <div class="col-12 col-md-2">
+                            <p class="price-value mb-0">₹ 67,490</p>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <p class="offer-variant mb-1">Galaxy S24 · 256 GB · Amber Yellow</p>
+                            <p class="offer-detail mb-0">Seller: Flipkart</p>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <p class="offer-detail mb-1">Delivery: Free · 3–5 days</p>
+                            <p class="offer-detail mb-0">Includes 1-year manufacturer warranty</p>
+                        </div>
+                        <div class="col-12 col-md-auto ms-md-auto"><a
+                                href="https://www.flipkart.com/samsung-galaxy-s24-5g-amber-yellow-128-gb/p/itmc7715e16403d1"
+                                class="btn-secondary-brand">View offer</a></div>
+                    </div>
+                </div>
+                <p id="comparison-note" class="comparison-note mt-4 mb-0">Demo only: sample stores, prices and delivery
+                    estimates are illustrative.</p>
+            </section>
+        </div>
+    </main>
+    <footer class="site-footer d-flex align-items-center">
+        <div></div>
+        <div
+            class="container site-container px-4 px-lg-5 d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <span class="fw-semibold">OPCP</span>
+
+            <span>Sample frontend · No live store data.</span>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -149,31 +149,30 @@
       </div>
     </footer>
   <script>
-  const signupForm = document.getElementById("signupForm");
-  const signupEmail = document.getElementById("signupEmail");
-  const signupEmailError = document.getElementById("signupEmailError");
-  const signupDemoMessage = document.getElementById("authDemoMessage");
-  const gmailPattern = /^[A-Za-z0-9]+(?:\.[A-Za-z0-9]+)*(?:\+[A-Za-z0-9]+)?@gmail\.com$/i;
-  const gmailFormatMessage = "Enter a valid Gmail address, such as name@gmail.com.";
+    const signupForm = document.getElementById("signupForm");
+    const signupEmail = document.getElementById("signupEmail");
+    const signupEmailError = document.getElementById("signupEmailError");
+    const signupDemoMessage = document.getElementById("authDemoMessage");
+    const gmailPattern = /^[A-Za-z0-9]+(?:\.[A-Za-z0-9]+)*(?:\+[A-Za-z0-9]+)?@gmail\.com$/i;
+    const gmailFormatMessage = "Enter a valid Gmail address, such as name@gmail.com.";
 
-  function validateSignupGmail() {
-    const value = signupEmail.value.trim();
-    const invalidFormat = value.length > 0 && !gmailPattern.test(value);
-    signupEmail.setCustomValidity(invalidFormat ? gmailFormatMessage : "");
-    signupEmailError.hidden = !invalidFormat;
-    return value.length > 0 && !invalidFormat;
-  }
+    function validateSignupGmail() {
+      const value = signupEmail.value.trim();
+      const invalidFormat = value.length > 0 && !gmailPattern.test(value);
+      signupEmail.setCustomValidity(invalidFormat ? gmailFormatMessage : "");
+      signupEmailError.hidden = !invalidFormat;
+      return value.length > 0 && !invalidFormat;
+    }
+    signupEmail.addEventListener("input", validateSignupGmail);
+    signupEmail.addEventListener("blur", validateSignupGmail);
+    validateSignupGmail();
+    signupForm.addEventListener("submit", (event) => event.preventDefault());
 
-  signupEmail.addEventListener("input", validateSignupGmail);
-  signupEmail.addEventListener("blur", validateSignupGmail);
-  validateSignupGmail();
-  signupForm.addEventListener("submit", (event) => event.preventDefault());
-
-  document.getElementById("signupButton").addEventListener("click", () => {
-    if (!validateSignupGmail() || !signupForm.reportValidity()) return;
-    signupDemoMessage.hidden = false;
-  });
-</script>
+    document.getElementById("signupButton").addEventListener("click", () => {
+      if (!validateSignupGmail() || !signupForm.reportValidity()) return;
+      signupDemoMessage.hidden = false;
+    });
+  </script>
 </body>
 </html>
 
